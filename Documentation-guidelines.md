@@ -2,7 +2,9 @@
 
 Documentation should be written in (Github-flavored) [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). 
 
-Use clear language, free of (non-Omeka) jargon. Explain every possible step, even the ones which seem obvious. It is better for users to skip a step they've already completed than be confused by a leap they can't follow. (See the [Peanut Butter and Jelly classroom exercise](http://static.zerorobotics.mit.edu/docs/team-activities/ProgrammingPeanutButterAndJelly.pdf) for an example of exact instructions)
+Use clear language, free of (non-Omeka) jargon. 
+
+Explain every possible step, even the ones which seem obvious. It is better for users to skip a step they've already completed than be confused by a leap they can't follow. Do not assume any prior knowledge on the part of the user for this documentation (See the [Peanut Butter and Jelly classroom exercise](http://static.zerorobotics.mit.edu/docs/team-activities/ProgrammingPeanutButterAndJelly.pdf) for an example of exact instructions).
 
 Break longer tasks up into short paragraphs or lists.
 
@@ -14,7 +16,8 @@ New page files should be saved in the appropriate folder, corresponding to the s
 Use the language found in the [Glossary](http://omeka.org/s/docs/user-manual/glossary/) in the documentation.
 
 ### Formatting
-Section headings should start with H2 (`##`) and go down to H4. 
+
+Section headings should start with H2 (`##`) and go down to H4. Create sections where it is logical in the documentation structure; they will appear in the left navigation of the documentation (see [Pages Management](http://omeka.org/s/docs/user-manual/sites/site_pages/) for an example of extensive section use)
 
 **Links**  
 Links should be composed as relative to the current file. 
